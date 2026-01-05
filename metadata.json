@@ -1,0 +1,5 @@
+{
+  "name": "Narrador IA Otimizado",
+  "description": "Converta seus livros (EPUB ou TXT) em audiolivros narrados em português usando a tecnologia de voz do Google Gemini.",
+  "requestFramePermissions": []
+}
